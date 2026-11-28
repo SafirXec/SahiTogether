@@ -4,17 +4,20 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
   <title>Khushi &amp; Sadiq &mdash; Royal Wedding Invitation</title>
+  <link rel="canonical" href="https://safirxec.github.io/SahiTogether/" />
   <meta name="description" content="With hearts filled with joy, we warmly invite you to celebrate the Wedding &amp; Reception of Khushi Shaikh &amp; Mohammed Sadiq Shaikh on 01 &amp; 02 January 2027 in Goa." />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://safirxec.github.io/SahiTogether/" />
   <meta property="og:title" content="Khushi &amp; Sadiq &mdash; Royal Wedding Invitation" />
   <meta property="og:description" content="01 &amp; 02 January 2027 &bull; Nikah, Dinner &amp; Reception in Goa. Tap to open your royal invitation." />
-  <meta property="og:image" content="share-preview.jpg" />
+  <meta property="og:image" content="https://safirxec.github.io/SahiTogether/share-preview.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Khushi &amp; Sadiq &mdash; Royal Wedding Invitation" />
   <meta name="twitter:description" content="01 &amp; 02 January 2027 &bull; Goa. Tap to open your royal invitation." />
-  <meta name="twitter:image" content="share-preview.jpg" />
+  <meta name="twitter:image" content="https://safirxec.github.io/SahiTogether/share-preview.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -124,8 +127,8 @@
       top: 50%;
       left: 50%;
       transform: translate(-50%, -50%);
-      width: 124px;
-      height: 124px;
+      width: 152px;
+      height: 152px;
       border: none;
       background: transparent;
       cursor: pointer;
@@ -167,13 +170,13 @@
 
     .envelope-container.opening .tap-hint { opacity: 0; }
 
-    /* ==================== STAGE 2: PARCHMENT & SATIN RIBBON ==================== */
-    .ribbon-stage {
+    /* ==================== STAGE 2: ROYAL VELVET SCROLL UNROLLING ==================== */
+    .scroll-stage {
       z-index: 35;
-      background: radial-gradient(circle at 50% 45%, #fbf3e4 0%, #f1e1c6 60%, #e4cfa9 100%);
+      background: radial-gradient(circle at 50% 45%, #5b0a18 0%, #36050d 65%, #1d0207 100%);
     }
 
-    .ribbon-wrap-inner {
+    .scroll-stage-inner {
       position: relative;
       width: 100%;
       height: 100%;
@@ -182,75 +185,118 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
+      padding: 24px;
       overflow: hidden;
     }
 
-    .satin-band {
+    .royal-decree-wrap {
+      position: relative;
+      width: 88%;
+      max-width: 380px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .scroll-rod {
       position: relative;
       width: 100%;
-      height: 70px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      z-index: 4;
+      height: 24px;
+      border-radius: 12px;
+      background: linear-gradient(180deg, #fff0cc 0%, #d4a756 32%, #8d6120 75%, #5b3b0e 100%);
+      box-shadow: 0 10px 22px rgba(0, 0, 0, 0.6), inset 0 2px 4px rgba(255, 255, 255, 0.55);
+      z-index: 5;
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.65s ease 0.28s;
     }
 
-    .satin-band::before {
+    .scroll-rod::before,
+    .scroll-rod::after {
       content: "";
       position: absolute;
-      left: -10%;
-      right: -10%;
-      height: 100%;
-      background: linear-gradient(180deg, #94172c 0%, #680e1d 30%, #520914 70%, #7c1324 100%);
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
-      border-top: 2px solid #ecd6ae;
-      border-bottom: 2px solid #ecd6ae;
-      transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.75s ease;
+      top: 50%;
+      width: 18px;
+      height: 32px;
+      transform: translateY(-50%);
+      border-radius: 6px;
+      background: radial-gradient(circle at 35% 35%, #fff2d1 0%, #c69544 55%, #654212 100%);
+      border: 1px solid #f7dfad;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.45);
     }
+    .scroll-rod::before { left: -10px; }
+    .scroll-rod::after { right: -10px; }
 
-    .ribbon-bow-btn {
+    .scroll-parchment-roll {
       position: relative;
-      z-index: 6;
-      border: none;
-      background: transparent;
-      cursor: pointer;
+      width: 88%;
+      height: 210px;
+      background:
+        linear-gradient(180deg, rgba(110, 72, 24, 0.32) 0%, transparent 18%, transparent 82%, rgba(110, 72, 24, 0.36) 100%),
+        radial-gradient(circle at 50% 50%, #fdf6e8 0%, #eed9b6 100%);
+      border-left: 3px solid #c69546;
+      border-right: 3px solid #c69546;
       display: flex;
+      flex-direction: column;
       align-items: center;
       justify-content: center;
-      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.75s ease;
-      filter: drop-shadow(0 10px 22px rgba(0,0,0,0.48));
-    }
-
-    .ribbon-monogram-preview {
       text-align: center;
-      margin-bottom: 34px;
-      color: var(--maroon-deep);
-      transition: transform 0.75s ease, opacity 0.75s ease;
-      z-index: 3;
+      padding: 18px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+      transform-origin: center center;
+      transition: height 0.95s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.7s ease 0.2s, transform 0.9s ease;
     }
 
-    .ribbon-monogram-preview .script-mini {
+    .scroll-parchment-roll .script-mini {
       font-family: 'Great Vibes', cursive;
-      font-size: 42px;
-      line-height: 1.1;
+      font-size: 40px;
       color: var(--maroon-deep);
-      text-shadow: 0 1px 2px rgba(255,255,255,0.8);
+      line-height: 1.1;
     }
 
-    .ribbon-monogram-preview .date-mini {
+    .scroll-parchment-roll .date-mini {
       font-family: 'Montserrat', sans-serif;
       font-size: 10px;
       letter-spacing: 0.22em;
       text-transform: uppercase;
-      color: var(--gold-antique);
-      margin-top: 4px;
+      color: var(--gold-dark);
+      margin-top: 6px;
       font-weight: 600;
     }
 
-    .ribbon-stage.unwrapping .satin-band::before { transform: scaleX(0); opacity: 0; }
-    .ribbon-stage.unwrapping .ribbon-bow-btn { transform: scale(1.3) rotate(15deg); opacity: 0; }
-    .ribbon-stage.unwrapping .ribbon-monogram-preview,
-    .ribbon-stage.unwrapping .tap-hint { opacity: 0; transform: translateY(-16px); }
+    .scroll-seal-btn {
+      margin-top: 14px;
+      border: 1.5px solid #c69546;
+      background: linear-gradient(145deg, #6e0e1e, #480712);
+      color: #f9e8c8;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      padding: 8px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+      transition: transform 0.3s ease, opacity 0.4s ease;
+    }
+
+    .scroll-stage.unrolling-scroll .scroll-rod-top {
+      transform: translateY(-230px);
+      opacity: 0;
+    }
+    .scroll-stage.unrolling-scroll .scroll-rod-bottom {
+      transform: translateY(230px);
+      opacity: 0;
+    }
+    .scroll-stage.unrolling-scroll .scroll-parchment-roll {
+      height: 620px;
+      opacity: 0;
+      transform: scale(1.06);
+    }
+    .scroll-stage.unrolling-scroll .scroll-seal-btn,
+    .scroll-stage.unrolling-scroll .tap-hint {
+      opacity: 0;
+      transform: scale(0.9);
+    }
 
     /* ==================== FLOATING REALISTIC LANTERNS ==================== */
     .floating-lanterns {
@@ -607,18 +653,58 @@
       margin: 4px auto 14px;
     }
 
+    .couple-names-group {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
     .couple-script {
       font-family: 'Great Vibes', 'Cormorant Garamond', Georgia, serif;
       font-size: 38px;
-      line-height: 1.1;
+      line-height: 1.12;
       color: var(--maroon-deep);
       font-weight: 400;
       text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
       margin-top: 2px;
+      transition: color 0.7s ease, text-shadow 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), filter 0.7s ease;
+      will-change: transform, text-shadow;
     }
 
     .couple-script.groom {
       font-size: 33px;
+    }
+
+    .couple-names-group.is-centered .couple-script {
+      color: #8b0e22;
+      transform: scale(1.035);
+      animation: nameCenterGlow 2.4s ease-in-out infinite alternate;
+    }
+
+    .couple-names-group.is-centered .weds-badge {
+      color: #8b0e22;
+      text-shadow: 0 0 12px rgba(235, 195, 105, 0.85), 0 0 22px rgba(196, 151, 82, 0.55);
+      transition: text-shadow 0.6s ease, color 0.6s ease;
+    }
+
+    @keyframes nameCenterGlow {
+      0% {
+        text-shadow:
+          0 0 8px rgba(242, 206, 120, 0.85),
+          0 0 18px rgba(212, 158, 56, 0.62),
+          0 0 32px rgba(168, 92, 24, 0.32),
+          0 1px 2px rgba(255, 250, 238, 0.85);
+        filter: drop-shadow(0 0 6px rgba(235, 185, 78, 0.45));
+      }
+      100% {
+        text-shadow:
+          0 0 14px rgba(255, 224, 145, 0.98),
+          0 0 28px rgba(226, 170, 62, 0.82),
+          0 0 46px rgba(182, 86, 36, 0.48),
+          0 1px 3px rgba(255, 252, 240, 0.95);
+        filter: drop-shadow(0 0 12px rgba(245, 196, 84, 0.72));
+      }
     }
 
     .parentage {
@@ -947,7 +1033,7 @@
 
         <!-- Ornate Wax Seal Button -->
         <button id="openEnvelopeBtn" class="wax-seal-btn" type="button" aria-label="Break Wax Seal to open invitation">
-          <svg viewBox="0 0 140 140" width="124" height="124" aria-hidden="true">
+          <svg viewBox="0 0 140 140" width="152" height="152" aria-hidden="true">
             <defs>
               <linearGradient id="goldWax" x1="0%" y1="0%" x2="100%" y2="100%">
                 <stop offset="0%" stop-color="#fff0cc" />
@@ -955,12 +1041,15 @@
                 <stop offset="70%" stop-color="#b8893d" />
                 <stop offset="100%" stop-color="#734e19" />
               </linearGradient>
+              <filter id="monogramEmboss" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="0" dy="1.2" stdDeviation="1.2" flood-color="#220208" flood-opacity="0.85" />
+              </filter>
             </defs>
-            <circle cx="70" cy="70" r="56" fill="url(#goldWax)" />
-            <circle cx="70" cy="70" r="49" fill="none" stroke="#684717" stroke-width="1.4" stroke-dasharray="3 3" />
-            <circle cx="70" cy="70" r="45" fill="#5e0b18" />
-            <text x="70" y="66" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="28" fill="#fdf2d8">K &amp; S</text>
-            <text x="70" y="85" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="7.5" font-weight="600" letter-spacing="3" fill="#e8c78c">2027</text>
+            <circle cx="70" cy="70" r="58" fill="url(#goldWax)" />
+            <circle cx="70" cy="70" r="51" fill="none" stroke="#684717" stroke-width="1.5" stroke-dasharray="3 3" />
+            <circle cx="70" cy="70" r="47" fill="#5e0b18" stroke="#9e7430" stroke-width="1" />
+            <text x="70" y="74" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="42" fill="#fff2d4" filter="url(#monogramEmboss)">K &amp; S</text>
+            <text x="70" y="96" text-anchor="middle" font-family="'Montserrat', sans-serif" font-size="8.5" font-weight="600" letter-spacing="3.2" fill="#e8c78c">2027</text>
           </svg>
         </button>
 
@@ -968,35 +1057,19 @@
       </div>
     </section>
 
-    <!-- ==================== STAGE 2: PARCHMENT & SATIN RIBBON ==================== -->
-    <section id="stageRibbon" class="stage-overlay ribbon-stage hidden-stage" aria-label="Ribbon Wrapped Card">
-      <div id="ribbonBox" class="ribbon-wrap-inner" role="button" aria-label="Unwrap Ribbon" tabindex="0">
-        <div class="ribbon-monogram-preview">
-          <div class="script-mini">Khushi &amp; Sadiq</div>
-          <div class="date-mini">01 &bull; 02 January 2027</div>
+    <!-- ==================== STAGE 2: ROYAL VELVET SCROLL UNROLLING ==================== -->
+    <section id="stageRibbon" class="stage-overlay scroll-stage hidden-stage" aria-label="Royal Decree Scroll">
+      <div id="ribbonBox" class="scroll-stage-inner" role="button" aria-label="Unroll Invitation Scroll" tabindex="0">
+        <div class="royal-decree-wrap">
+          <div class="scroll-rod scroll-rod-top" aria-hidden="true"></div>
+          <div class="scroll-parchment-roll">
+            <div class="script-mini">Khushi &amp; Sadiq</div>
+            <div class="date-mini">01 &bull; 02 January 2027 &bull; Goa</div>
+            <button id="unwrapRibbonBtn" class="scroll-seal-btn" type="button">Unroll Scroll</button>
+          </div>
+          <div class="scroll-rod scroll-rod-bottom" aria-hidden="true"></div>
         </div>
-
-        <div class="satin-band">
-          <button id="unwrapRibbonBtn" class="ribbon-bow-btn" type="button" aria-label="Unwrap Ribbon">
-            <svg viewBox="0 0 180 120" width="168" height="112" aria-hidden="true">
-              <defs>
-                <linearGradient id="bowGold" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#fff2d1" />
-                  <stop offset="45%" stop-color="#e5c27a" />
-                  <stop offset="100%" stop-color="#9a712e" />
-                </linearGradient>
-              </defs>
-              <ellipse cx="60" cy="50" rx="36" ry="24" fill="url(#bowGold)" transform="rotate(-18 60 50)" />
-              <ellipse cx="120" cy="50" rx="36" ry="24" fill="url(#bowGold)" transform="rotate(18 120 50)" />
-              <path d="M72 65 C60 85 45 105 32 115" stroke="url(#bowGold)" stroke-width="12" stroke-linecap="round" fill="none" />
-              <path d="M108 65 C120 85 135 105 148 115" stroke="url(#bowGold)" stroke-width="12" stroke-linecap="round" fill="none" />
-              <circle cx="90" cy="52" r="15" fill="#5e0b18" stroke="url(#bowGold)" stroke-width="3" />
-              <text x="90" y="56" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="14" fill="#fdf2d8">&hearts;</text>
-            </svg>
-          </button>
-        </div>
-
-        <div class="tap-hint" style="bottom: 18%;">Tap ribbon to unwrap</div>
+        <div class="tap-hint" style="bottom: 13%;">Tap scroll to unroll</div>
       </div>
     </section>
 
@@ -1056,17 +1129,19 @@
               With hearts filled with joy and souls blessed with love, we request the honour of your presence as we celebrate a precious union of two hearts, a timeless bond of love, and the beginning of a beautiful forever.
             </p>
 
-            <h1 class="couple-script">Khushi Shaikh</h1>
-            <p class="parentage">Daughter of Late Mr. Xec Mamad Anif &amp; Mrs. Farida Begum</p>
+            <div id="coupleNamesCenter" class="couple-names-group">
+              <h1 class="couple-script">Khushi Shaikh</h1>
+              <p class="parentage">Daughter of Late Mr. Xec Mamad Anif &amp; Mrs. Farida Begum</p>
 
-            <div class="weds-badge">
-              <span class="weds-wing">&#10022;</span>
-              <span>WEDS</span>
-              <span class="weds-wing">&#10022;</span>
+              <div class="weds-badge">
+                <span class="weds-wing">&#10022;</span>
+                <span>WEDS</span>
+                <span class="weds-wing">&#10022;</span>
+              </div>
+
+              <h2 class="couple-script groom">Mohammed Sadiq Shaikh</h2>
+              <p class="parentage">Son of Mr. Mohamed Mushtaq Shaikh &amp; Mrs. Seema Shaikh</p>
             </div>
-
-            <h2 class="couple-script groom">Mohammed Sadiq Shaikh</h2>
-            <p class="parentage">Son of Mr. Mohamed Mushtaq Shaikh &amp; Mrs. Seema Shaikh</p>
 
             <div class="heart-rule"><span class="heart-icon">&#9825;</span></div>
             <div id="scrollCueBtn" class="scroll-cue">Scroll to explore celebrations &darr;</div>
@@ -1107,7 +1182,8 @@
               <h3 class="event-subtitle">Followed by Dinner</h3>
               <p class="event-copy">
                 Mountain View Open Air Hall &amp; Banquet Hall<br />
-                Chinchant, Molcornem Village Panchayat, Goa
+                Chinchant, Molcornem Village Panchayat, Goa<br />
+                <strong>Timing:</strong> From 8:00 PM
               </p>
               <a class="map-link-btn" href="https://www.google.com/maps/search/?api=1&query=Mountain+View+Open+Air+Hall+Molcornem+Goa&query_place_id=ChIJh9NBPlOrvzsRK4jgJAgF918" target="_blank" rel="noopener noreferrer">
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
@@ -1284,6 +1360,17 @@
         revealElements.forEach(function (el) { el.classList.add('in-view'); });
       }
 
+      const coupleNamesCenter = document.getElementById('coupleNamesCenter');
+
+      function updateCenterNameGlow() {
+        if (!coupleNamesCenter || !mainContent.classList.contains('revealed')) return;
+        const rect = coupleNamesCenter.getBoundingClientRect();
+        const blockMid = rect.top + rect.height * 0.5;
+        const viewMid = window.innerHeight * 0.5;
+        const isCentered = Math.abs(blockMid - viewMid) <= window.innerHeight * 0.30;
+        coupleNamesCenter.classList.toggle('is-centered', isCentered);
+      }
+
       function syncLanternVisibility() {
         if (!floatingLanterns) return;
         const show = mainContent.classList.contains('revealed') && window.scrollY > 210;
@@ -1337,6 +1424,7 @@
 
       window.addEventListener('scroll', function () {
         syncLanternVisibility();
+        updateCenterNameGlow();
         const curY = window.scrollY || 0;
         const delta = curY - lastScrollY;
         lastScrollY = curY;
@@ -1441,7 +1529,7 @@
       function handleUnwrapRibbon() {
         if (isUnwrappingRibbon) return;
         isUnwrappingRibbon = true;
-        stageRibbon.classList.add('unwrapping');
+        stageRibbon.classList.add('unrolling-scroll');
         setTimeout(function () {
           stageRibbon.classList.add('hidden-stage');
           mainContent.classList.add('revealed');
@@ -1450,7 +1538,8 @@
           if (petalsBox) petalsBox.classList.add('active');
           sections[0].classList.add('in-view');
           window.scrollTo({ top: 0, behavior: 'smooth' });
-        }, 760);
+          setTimeout(updateCenterNameGlow, 80);
+        }, 880);
       }
 
       openEnvelopeBtn.addEventListener('click', function (e) { e.stopPropagation(); handleOpenEnvelope(); });
@@ -1464,11 +1553,12 @@
         isOpeningEnvelope = false;
         isUnwrappingRibbon = false;
         mainContent.classList.remove('revealed');
+        if (coupleNamesCenter) coupleNamesCenter.classList.remove('is-centered');
         stickyTabs.classList.remove('visible');
         floatingLanterns.classList.remove('active');
         if (petalsBox) petalsBox.classList.remove('active');
         envelopeBox.classList.remove('opening');
-        stageRibbon.classList.remove('unwrapping');
+        stageRibbon.classList.remove('unrolling-scroll');
         stageRibbon.classList.add('hidden-stage');
         stageEnvelope.classList.remove('hidden-stage');
         window.scrollTo({ top: 0, behavior: 'smooth' });
